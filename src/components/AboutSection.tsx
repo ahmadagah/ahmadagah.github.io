@@ -42,10 +42,6 @@ function AboutSection() {
               <p className="text-sm text-gray-600 dark:text-gray-400">Portland State University</p>
               <p className="text-sm text-gray-500 dark:text-gray-500">Expected March 2026</p>
             </div>
-            <div className="accent-border-left pl-4 transition-colors">
-              <p className="font-medium text-gray-900 dark:text-white">Bachelor in Finance</p>
-              <p className="text-sm text-gray-600 dark:text-gray-400">Savitribai Phule Pune University</p>
-            </div>
           </div>
         </div>
 
